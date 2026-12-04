@@ -1,0 +1,13 @@
+[package]
+name="vault"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+keyring = "4.2.0"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = { version = "3", features = ["OSX_10_15"] }
+
+[features]
+macos-signed = []
