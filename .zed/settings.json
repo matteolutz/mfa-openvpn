@@ -1,0 +1,22 @@
+{
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "cargo": {
+          "extraEnv": {
+            "CC": "/usr/bin/clang",
+            "CXX": "/usr/bin/clang++",
+            "CMAKE_GENERATOR": "Ninja"
+          }
+        },
+        "check": {
+          "extraEnv": {
+            "CC": "/usr/bin/clang",
+            "CXX": "/usr/bin/clang++",
+            "CMAKE_GENERATOR": "Ninja"
+          }
+        }
+      }
+    }
+  }
+}
