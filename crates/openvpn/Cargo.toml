@@ -1,0 +1,8 @@
+[package]
+name="openvpn"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+openvpn-connect = { version = "0.1.2", default-features = false, features = ["vendor"] }
+parking_lot = "0.13.0"
