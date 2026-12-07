@@ -10,4 +10,4 @@ pub use handler::*;
 mod client;
 pub use client::*;
 
-pub use openvpn_connect::{Client, Config, Credentials};
+pub use openvpn_connect::{Client, Config, Credentials, Evaluation, Result as BaseResult, Status};

@@ -9,4 +9,3 @@ edition = "2024"
 [workspace.dependencies]
 vault = { path = "./crates/vault" }
 openvpn = { path = "./crates/openvpn" }
-ui = { path = "./crates/ui" }
