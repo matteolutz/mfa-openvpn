@@ -1,0 +1,11 @@
+[package]
+name="ui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+vault.workspace = true
+openvpn.workspace = true
+
+gpui-kit = "0.12.0"
+gpui-tray = { version = "0.3", default-features = false, features = ["gpui-kit", "menu-state"] }

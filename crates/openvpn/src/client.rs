@@ -4,7 +4,7 @@ use parking_lot::Mutex;
 
 use crate::BoxedEventHandler;
 
-#[derive(Default)]
+#[derive(Debug, Default, Clone)]
 pub enum State {
     #[default]
     Disconnected,
@@ -57,6 +57,10 @@ impl StatefulClient {
         let client = openvpn_connect::Client::new(handler)?;
 
         Ok(Self { client, state })
+    }
+
+    pub fn state(&self) -> State {
+        self.state.lock().clone()
     }
 }
 
